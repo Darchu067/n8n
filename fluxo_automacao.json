@@ -1,0 +1,24 @@
+{
+  "name": "Fluxo de Automação de Dados",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "exemplo-node-1",
+      "name": "Início",
+      "type": "n8n-nodes-base.start",
+      "typeVersion": 1,
+      "position": [250, 300]
+    }
+  ],
+  "connections": {},
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": [],
+  "triggerCount": 0,
+  "updatedAt": "2024-01-01T00:00:00.000Z",
+  "versionId": "1"
+}
+
